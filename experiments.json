@@ -36,7 +36,130 @@
    "posts": "1 to 16",
    "starts": "2026-11-19",
    "ends": "2026-12-04",
-   "result": null
+   "result": {
+    "scored_at": "2026-11-30",
+    "status": "provisional: 8 of 16 posts are old enough to count (posts 1 to 8). Posts 9 to 11 are under 3 days old and 12 to 16 are not posted yet. Rescore once the cycle ends on 2026-12-04.",
+    "source": "Windsor.ai instagram connector, rocketpowertech only (reach, saves, shares, likes, comments)",
+    "partial": false,
+    "posts_counted": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "per_post": [
+     {
+      "n": 1,
+      "media_id": "18135045232829282",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 2,
+      "media_id": "18150137797570410",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 3,
+      "media_id": "18191941939411765",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 4,
+      "media_id": "18084892289345058",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 5,
+      "media_id": "18073429550502687",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 6,
+      "media_id": "18420385267087992",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 7,
+      "media_id": "18134758615696624",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     },
+     {
+      "n": 8,
+      "media_id": "18129991972918599",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "engagements": 0,
+      "engagement_rate": null
+     }
+    ],
+    "median_reach": 0,
+    "median_engagement_rate": null,
+    "compared_to": null,
+    "verdict": "baseline (first cycle, nothing to compare against)",
+    "kept": false,
+    "confidence": "low",
+    "notes": "Every counted post shows 0 reach and 0 engagements. Windsor shows 2 followers on 2026-11-29 and almost no account reach, so the posts are not reaching anyone yet and no style can be judged. Median reach is under 50, so keep testing."
+   }
+  },
+  {
+   "cycle": 2,
+   "style": "B",
+   "posts": "17 to 30",
+   "starts": "2026-12-05",
+   "ends": "2026-12-18",
+   "result": null,
+   "status": "waiting for Charles to approve",
+   "review_canvas": "https://claude.ai/artifact/DF1WHLXWTb4RHoN4YXNJZe",
+   "why": "Next untested style in test_order, and the one Charles asked for. Cycle 1 was a low confidence baseline, so nothing was added to the base."
   }
  ],
  "notes": "Charles asked for floating islands to be tested next, inspired by a soft blob card ad he liked."
