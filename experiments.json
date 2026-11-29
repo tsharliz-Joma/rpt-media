@@ -157,7 +157,7 @@
    "starts": "2026-12-05",
    "ends": "2026-12-18",
    "result": null,
-   "status": "waiting for Charles to approve",
+   "status": "approved by Charles on 2026-11-30",
    "review_canvas": "https://claude.ai/artifact/DF1WHLXWTb4RHoN4YXNJZe",
    "why": "Next untested style in test_order, and the one Charles asked for. Cycle 1 was a low confidence baseline, so nothing was added to the base."
   }

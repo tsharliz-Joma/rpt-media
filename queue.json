@@ -248,8 +248,7 @@
    "story": "stories/rpt-story-17.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -263,8 +262,7 @@
    "story": "stories/rpt-story-18.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -278,8 +276,7 @@
    "story": "stories/rpt-story-19.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -293,8 +290,7 @@
    "story": "stories/rpt-story-20.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -308,8 +304,7 @@
    "story": "stories/rpt-story-21.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -323,8 +318,7 @@
    "story": "stories/rpt-story-22.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -338,8 +332,7 @@
    "story": "stories/rpt-story-23.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -353,8 +346,7 @@
    "story": "stories/rpt-story-24.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -368,8 +360,7 @@
    "story": "stories/rpt-story-25.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -383,8 +374,7 @@
    "story": "stories/rpt-story-26.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -398,8 +388,7 @@
    "story": "stories/rpt-story-27.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -413,8 +402,7 @@
    "story": "stories/rpt-story-28.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -428,8 +416,7 @@
    "story": "stories/rpt-story-29.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   },
@@ -443,8 +430,7 @@
    "story": "stories/rpt-story-30.jpg",
    "story_posted": false,
    "story_media_id": null,
-   "hold": true,
-   "hold_reason": "Waiting for Charles to approve cycle 2",
+   "hold": false,
    "style": "B",
    "cycle": 2
   }
