@@ -203,14 +203,15 @@
    "title": "Before and after",
    "image": "posts/rpt-post-14.jpg",
    "caption": "What actually changes when we rebuild a gym website:\n\nBefore: a timetable hidden in a PDF, no prices, and a page that's hard to read on a phone.\nAfter: the timetable right on the page, clear prices, and everything built for phones first, because that's where people look you up.\n\n#gymwebsite #webdesign #boxinggym #gymowner",
-   "posted": false,
-   "media_id": null,
+   "posted": true,
+   "media_id": "17983659987134017",
    "story": "stories/rpt-story-14.jpg",
-   "story_posted": false,
-   "story_media_id": null,
+   "story_posted": true,
+   "story_media_id": "18400255900166554",
    "hold": false,
    "style": "A",
-   "cycle": 1
+   "cycle": 1,
+   "posted_at": "2026-12-02T18:10:23+11:00"
   },
   {
    "n": 15,
