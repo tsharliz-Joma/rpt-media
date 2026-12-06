@@ -263,14 +263,15 @@
    "title": "The five second test",
    "image": "posts/rpt-post-18.jpg",
    "caption": "A quick test for your gym website. Show your homepage to a friend who has never been to your gym. Give them five seconds, then ask:\n\nWhat do they teach?\nWhere are they?\nHow do I start?\n\nIf they can't answer all three, put those answers right at the top of the page.\n\n#gymwebsite #boxinggym #gymowner #webdesign",
-   "posted": false,
-   "media_id": null,
+   "posted": true,
+   "media_id": "17912233113599001",
    "story": "stories/rpt-story-18.jpg",
-   "story_posted": false,
-   "story_media_id": null,
+   "story_posted": true,
+   "story_media_id": "17911798503668300",
    "hold": false,
    "style": "B",
-   "cycle": 2
+   "cycle": 2,
+   "posted_at": "2026-12-06T18:09:28+11:00"
   },
   {
    "n": 19,
