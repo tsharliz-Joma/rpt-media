@@ -293,14 +293,15 @@
    "title": "A page for first timers",
    "image": "posts/rpt-post-20.jpg",
    "caption": "Walking into a boxing gym for the first time can feel like a lot.\n\nA short page for first timers helps. Tell them what to wear and bring, what happens in the first class, and that nobody expects them to know anything yet.\n\nThe easier the first step feels, the easier it is to take.\n\n#boxinggym #gymowner #beginnerboxing #personaltrainer",
-   "posted": false,
-   "media_id": null,
+   "posted": true,
+   "media_id": "18389451292237066",
    "story": "stories/rpt-story-20.jpg",
-   "story_posted": false,
-   "story_media_id": null,
+   "story_posted": true,
+   "story_media_id": "18279052564305592",
    "hold": false,
    "style": "B",
-   "cycle": 2
+   "cycle": 2,
+   "posted_at": "2026-12-08T18:09:37+11:00"
   },
   {
    "n": 21,
